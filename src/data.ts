@@ -38,7 +38,7 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "2", label: "Built projects" },
+  { value: "3", label: "Built projects" },
   { value: "React", label: "Frontend focus" },
   { value: "Node.js", label: "Backend focus" },
 ];
@@ -79,12 +79,12 @@ export const education = [
 export const experience = [
   {
     role: "Full-Stack Developer — Muri (Personal Flagship)",
-    period: "2025 — Present",
+    period: "2026 — Present",
     body: "AI-powered Learning Management System. Evolved from desktop prototype to mobile-first app: onboarding, streaks, achievements, bookmarks, notes, certificates, and a Gemini AI tutor integrated at the lesson level.",
   },
   {
     role: "Full-Stack Developer — Payroll Monitoring System",
-    period: "2025",
+    period: "2026",
     body: "Payroll ops tool for MdBusinessCenter — centralized attendance, deductions, and reporting so admins can audit payroll in one place. Stack: Laravel/PHP, MySQL, deployed on Vercel.",
   },
   {
@@ -162,7 +162,7 @@ export const projects: Project[] = [
   {
     title: "Payroll Monitoring System",
     category: "Full-Stack Apps",
-    year: "2025",
+    year: "2026",
     summary: "Payroll ops dashboard for tracking deductions & generating reports.",
     detail:
       "Internal tool for MdBusinessCenter. Admins manage employees, monitor deductions, and generate payroll reports in one place — previously scattered across spreadsheets.",
@@ -190,12 +190,12 @@ export const projects: Project[] = [
 
 export const notes: { date: string; title: string; body: string; image?: string }[] = [
   {
-    date: "Aug 2025",
+    date: "Aug 2026",
     title: "Getting Composer & XAMPP to stop fighting Windows",
     body: "OpenSSL, SSL/TLS cert errors, and a missing zip extension — three small config fixes that saved an entire afternoon. Documented for next setup.",
   },
   {
-    date: "Jul 2025",
+    date: "Jul 2026",
     title: "What EA domain-alignment tables are actually for",
     body: "After building two org profiles end-to-end, here's why business → tech traceability matters — and what breaks when you skip it.",
   },
@@ -206,17 +206,11 @@ export const notes: { date: string; title: string; body: string; image?: string 
     image: certificateImage,
   },
   {
-    date: "November 2026",
-    title: "Shipping an AI tutor inside a mobile LMS",
-    body: "How Muri's Claude tutor went from a bolted-on chat box to a lesson-native assistant that feels like part of the course.",
-  },
-  {
     date: "December 2026",
     title: "Certificate of Prompt Master Engineering",
     body: "I know how to setp-up and Operating System and TroubleShoot Sharing IP Adress in Computer and Print between another computer that have 1 computer usable",
     image: promptMasterEngineeringImage,
   },
-
   {
     date: "December 2026",
     title: "Certificate of Machine Learning",
