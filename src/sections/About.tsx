@@ -64,13 +64,15 @@ export default function About({
     >
       <section className="about-hero" aria-labelledby="about-title">
         <div className="about-hero__copy">
-          <p className="section-eyebrow">JUNIOR SOFTWARE ENGINEER · OPEN TO OPPORTUNITIES</p>
+          <p className="section-eyebrow">SOFTWARE ENGINEER · OPEN TO OPPORTUNITIES</p>
           <h2 className="about-hero__title" id="about-title">
             I build software and website that makes <span>everyday work better.</span>
           </h2>
           <p className="about-hero__intro">
-            I’m {profile.name}, a full-stack developer and Information Systems student
-            in the Makilala Institute Science and Technology(MIST). I build an Ai and  understanding the problem  and how to solve it 
+            I’m {profile.name}, a Software Engineer and Full-Stack Developer studying
+            Information Systems at Makilala Institute of Science and Technology (MIST).
+            I build practical AI-powered solutions by understanding real problems and
+            turning them into reliable software.
 
           </p>
           <div className="about-hero__actions">
