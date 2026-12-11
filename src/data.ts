@@ -13,7 +13,7 @@ import muriLogo from "../muri-logo.jpg";
 import payrollLogo from "../rcmeatshop.png";
 import promptMasterEngineeringImage from "../Certificate Prompt Master Engineering.jpg";
 import machineLearningCertificateImage from "../Certificate-MachinLearning.jpg";
-import Fisherfolk from "../fisherfolk.jpg";
+import Fisherfolk from "../Fisherfolk.jpg";
 
 export const profile = {
   name: "John Mart Murillon",
