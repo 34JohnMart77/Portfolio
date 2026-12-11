@@ -11,15 +11,16 @@ import locationImage from "../Location.jpg";
 import certificateImage from "../certificate.jpg";
 import muriLogo from "../muri-logo.jpg";
 import payrollLogo from "../rcmeatshop.png";
-
-
+import promptMasterEngineeringImage from "../Certificate Prompt Master Engineering.jpg";
+import machineLearningCertificateImage from "../Certificate-MachinLearning.jpg";
+import Fisherfolk from "../fisherfolk.jpg";
 
 export const profile = {
   name: "John Mart Murillon",
   initials: "JM",
   avatar: profileImage,
   avatarDirections: [profile1, profile2, profile3, profile4, profile5, profile6, profile7, profile8],
-  title: "Full-Stack Developer",
+  title: "Software Engineer - Full Stack Developer",
   subtitle: "Node.js • TypeScript • React • MySQL • MongoDB • Laravel • Python • Fast API • Gemini",
   status: "Open to junior roles & internships",
   email: "johnmart.murillon@gmail.com",
@@ -86,6 +87,11 @@ export const experience = [
     period: "2025",
     body: "Payroll ops tool for MdBusinessCenter — centralized attendance, deductions, and reporting so admins can audit payroll in one place. Stack: Laravel/PHP, MySQL, deployed on Vercel.",
   },
+  {
+    role: "Full-Stack-Website - Fisherfolk (Business)",
+    period: "2026 - Present",
+    body: "Fisherfolk Management and Monitoring System for Client",
+  },
 ];
 
 export const skillGroups = [
@@ -123,7 +129,7 @@ export const skillGroups = [
   },
 ];
 
-export type ProjectCategory = "Full-Stack Apps" | "Concepts" | "Mobile";
+export type ProjectCategory = "Full-Stack Apps" | "Full-Stack Website" | "Concepts" | "Mobile";
 
 export interface Project {
   title: string;
@@ -165,6 +171,21 @@ export const projects: Project[] = [
     liveUrl: "https://qr-pay-monitor.vercel.app/",
     featured: true,
   },
+
+  {
+    title: "Fisherfolk",
+    category: "Full-Stack Website",
+    year: "2026",
+    summary: " Manage the client  and Moniitor ther service and Stocks",
+    detail: "Manage the client. Admin Monitor Clients. Product and Services",
+    stack: ["Laravel", "Reactjs", "Leaflet", "Mysql", "Render"],
+    logo: Fisherfolk,
+    liveUrl: "https://fisherfolk.onrender.com/",
+    featured: true,
+
+
+
+  }
 ]
 
 export const notes: { date: string; title: string; body: string; image?: string }[] = [
@@ -188,5 +209,18 @@ export const notes: { date: string; title: string; body: string; image?: string 
     date: "November 2026",
     title: "Shipping an AI tutor inside a mobile LMS",
     body: "How Muri's Claude tutor went from a bolted-on chat box to a lesson-native assistant that feels like part of the course.",
+  },
+  {
+    date: "December 2026",
+    title: "Certificate of Prompt Master Engineering",
+    body: "I know how to setp-up and Operating System and TroubleShoot Sharing IP Adress in Computer and Print between another computer that have 1 computer usable",
+    image: promptMasterEngineeringImage,
+  },
+
+  {
+    date: "December 2026",
+    title: "Certificate of Machine Learning",
+    body: "I know how to setp-up and Operating System and TroubleShoot Sharing IP Adress in Computer and Print between another computer that have 1 computer usable",
+    image: machineLearningCertificateImage,
   },
 ];
