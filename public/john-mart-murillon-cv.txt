@@ -1,36 +1,34 @@
 JOHN MART MURILLON
-Full-Stack Developer — Node.js • TypeScript • React
+Sotware Engineer Full-Stack Developer — Python • MySQL • React
 Caraga Region, Philippines • Remote-friendly
 Email: johnmart.murillon@gmail.com
-Phone: +63 985 260 9323
+Phone: +63 985 260 932
 GitHub: https://github.com/34JohnMart77
 LinkedIn: https://linkedin.com/in/johnmartmurillon
 
 SUMMARY
-Full-stack developer focused on building end-to-end products with Node.js/TypeScript on the backend, React on the frontend, and MySQL/MongoDB for data. Comfortable owning API design, schema modeling, auth, and UI from idea to deployment. Recent work includes AI-integrated LMS, trading-style dashboards, and enterprise architecture case studies.
+Software Engineer and Full-stack developer focused on building end-to-end projects with Python/Pytourch  on the backend, React on the frontend, and MySQL/MongoDB for data. Comfortable owning API design, schema modeling, auth, and UI from idea to deployment. Recent work includes AI-integrated LMS, trading-style dashboards, and enterprise architecture case studies.
+and Problem Solving
 
 CORE STACK
 Frontend: React, TypeScript, Vite, HTML/CSS, Motion
-Backend: Node.js/Express, Laravel/PHP, REST APIs, OAuth/JWT
+Backend: Node.js/Express, Laravel/PHP, REST APIs, OAuth/JWT, Python/Pytourch
 Data: MySQL, MongoDB/Mongoose, XAMPP
-Tools: Git/GitHub, Composer, Vercel
+Tools: Git/GitHub, Composer, Vercel, Render
 
 PROJECTS
-— Muri (2025) — AI-powered mobile LMS
+— Muri (2026) — AI-powered mobile LMS
   React + TypeScript + Laravel + MySQL + Claude API
   Mobile-first learning system with onboarding, streaks, achievements, bookmarks, notes, certificates, and an in-lesson AI tutor.
 
-— Ledger (2025) — Stock Portfolio Dashboard
-  React + TypeScript + Node.js + MongoDB + OAuth
-  Terminal-style dashboard with equity curves, sector filters, holdings table, and a full Mongoose data model.
-
-— Payroll Monitoring System (2024)
+— Payroll Monitoring System (2026)
   Laravel/PHP + MySQL + Vercel — https://qr-pay-monitor.vercel.app/
   Ops tool for tracking employee deductions and generating payroll reports.
 
-— Enterprise Architecture Case Studies (2024-2025)
-  AR E-School AI Chatbot & Kalinga AgriLivestock Enterprise — mapped business → application → data → technology alignment.
-
+- Fisherfolk Management System (2026)
+   Laravel/PHP + MySQL + Render + React — https://fisherfolk.onrender.com/
+   Manage the client and Services and products
+  
 EDUCATION
 BS Information Systems — Makilala Institute of Science and Technology (2022 — Present)
 Coursework: Human-Computer Interaction, Enterprise Architecture, Statistics, Data Structures & Algorithms.
