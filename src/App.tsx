@@ -97,7 +97,7 @@ function App() {
           </AnimatePresence>
         </motion.div>
         <footer className="site-footer">
-          <span>© {new Date().getFullYear()} John Mart Murillon · Built with React + TypeScript + Vite</span>
+          <span>© {new Date().getFullYear()} John Mart Murillon </span>
           <span>
             <a href="https://github.com/34JohnMart77" target="_blank" rel="noreferrer">GitHub</a>
             {" · "}
