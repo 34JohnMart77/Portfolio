@@ -190,17 +190,7 @@ export const projects: Project[] = [
 
 export const notes: { date: string; title: string; body: string; image?: string }[] = [
   {
-    date: "Aug 2026",
-    title: "Getting Composer & XAMPP to stop fighting Windows",
-    body: "OpenSSL, SSL/TLS cert errors, and a missing zip extension — three small config fixes that saved an entire afternoon. Documented for next setup.",
-  },
-  {
-    date: "Jul 2026",
-    title: "What EA domain-alignment tables are actually for",
-    body: "After building two org profiles end-to-end, here's why business → tech traceability matters — and what breaks when you skip it.",
-  },
-  {
-    date: "Jan 2026",
+    date: "March 2026",
     title: "Certificate of National Certificate 2 in CSS",
     body: "I know how to setp-up and Operating System and TroubleShoot Sharing IP Adress in Computer and Print between another computer that have 1 computer usable",
     image: certificateImage,
