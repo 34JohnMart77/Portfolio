@@ -78,14 +78,14 @@ export const education = [
 
 export const experience = [
   {
+    role: "Full-Stack Developer — Payroll Monitoring System",
+    period: "2024",
+    body: "Payroll ops tool for MdBusinessCenter — centralized attendance, deductions, and reporting so admins can audit payroll in one place. Stack: Nodejs, Reactjs MongoDB Lovable Verce, deployed on Vercel.",
+  },
+  {
     role: "Full-Stack Developer — Muri (Personal Flagship)",
     period: "2026 — Present",
     body: "AI-powered Learning Management System. Evolved from desktop prototype to mobile-first app: onboarding, streaks, achievements, bookmarks, notes, certificates, and a Gemini AI tutor integrated at the lesson level.",
-  },
-  {
-    role: "Full-Stack Developer — Payroll Monitoring System",
-    period: "2026",
-    body: "Payroll ops tool for MdBusinessCenter — centralized attendance, deductions, and reporting so admins can audit payroll in one place. Stack: Nodejs, Reactjs MongoDB Lovable Verce, deployed on Vercel.",
   },
   {
     role: "Full-Stack-Website - Fisherfolk (Business)",
@@ -162,7 +162,7 @@ export const projects: Project[] = [
   {
     title: "Payroll Monitoring System",
     category: "Full-Stack Apps",
-    year: "2026",
+    year: "2024",
     summary: "Payroll ops dashboard for tracking deductions & generating reports.",
     detail:
       "Internal tool for MdBusinessCenter. Admins manage employees, monitor deductions, and generate payroll reports in one place — previously scattered across spreadsheets.",
