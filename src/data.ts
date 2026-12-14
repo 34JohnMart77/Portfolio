@@ -85,7 +85,7 @@ export const experience = [
   {
     role: "Full-Stack Developer — Payroll Monitoring System",
     period: "2026",
-    body: "Payroll ops tool for MdBusinessCenter — centralized attendance, deductions, and reporting so admins can audit payroll in one place. Stack: Laravel/PHP, MySQL, deployed on Vercel.",
+    body: "Payroll ops tool for MdBusinessCenter — centralized attendance, deductions, and reporting so admins can audit payroll in one place. Stack: Nodejs, Reactjs MongoDB Lovable Verce, deployed on Vercel.",
   },
   {
     role: "Full-Stack-Website - Fisherfolk (Business)",
